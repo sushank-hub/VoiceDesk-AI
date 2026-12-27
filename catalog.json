@@ -1,0 +1,13 @@
+{
+  "employees": {
+    "E1001": {"team": "Engineering", "active": true},
+    "E1002": {"team": "Operations", "active": true},
+    "E1003": {"team": "Former employee", "active": false}
+  },
+  "services": {
+    "VPN": {"status": "DEGRADED", "incident": "INC-DEMO-900", "queue": "Network Support", "steps": []},
+    "LOGIN": {"status": "ONLINE", "incident": null, "queue": "Identity Support", "steps": [{"id": "L1", "text": "Use the official sign-in page and follow the organization's self-service recovery instructions. Never share your password or MFA code."}, {"id": "L2", "text": "If the recovery page is unavailable or access is still blocked, stop and request support."}]},
+    "PRINTER": {"status": "ONLINE", "incident": null, "queue": "Workplace Support", "steps": [{"id": "P1", "text": "Check whether the printer is selected and online in your computer's print dialog."}, {"id": "P2", "text": "If it is still unavailable, note the displayed error and ask support to investigate. Do not open or disassemble equipment."}]},
+    "OTHER": {"status": "UNKNOWN", "incident": null, "queue": "General Service Desk", "steps": []}
+  }
+}

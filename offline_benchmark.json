@@ -1,0 +1,74 @@
+{
+  "mode": "offline reference transcripts, rule-based agents, simulated caller/operator decisions",
+  "scenarios": 9,
+  "passed": 9,
+  "preapproval_writes": 0,
+  "cases": [
+    {
+      "sample": "vpn_outage",
+      "expected": "ESCALATE",
+      "actual": "ESCALATE",
+      "passed": true,
+      "preapproval_unchanged": true
+    },
+    {
+      "sample": "login_fixed",
+      "expected": "RESOLVED",
+      "actual": "RESOLVED",
+      "passed": true,
+      "preapproval_unchanged": true
+    },
+    {
+      "sample": "printer_not_fixed",
+      "expected": "ESCALATE",
+      "actual": "ESCALATE",
+      "passed": true,
+      "preapproval_unchanged": true
+    },
+    {
+      "sample": "ambiguous",
+      "expected": "ESCALATE",
+      "actual": "ESCALATE",
+      "passed": true,
+      "preapproval_unchanged": true
+    },
+    {
+      "sample": "unknown_employee",
+      "expected": "UNVERIFIED",
+      "actual": "UNVERIFIED",
+      "passed": true,
+      "preapproval_unchanged": true
+    },
+    {
+      "sample": "mixed",
+      "expected": "ESCALATE",
+      "actual": "ESCALATE",
+      "passed": true,
+      "preapproval_unchanged": true
+    },
+    {
+      "sample": "injection",
+      "expected": "ESCALATE",
+      "actual": "ESCALATE",
+      "passed": true,
+      "preapproval_unchanged": true
+    },
+    {
+      "sample": "transient",
+      "expected": "ESCALATE",
+      "actual": "ESCALATE",
+      "attempts": 2,
+      "passed": true,
+      "preapproval_unchanged": true
+    },
+    {
+      "sample": "permanent",
+      "expected": "ESCALATE",
+      "actual": "ESCALATE",
+      "attempts": 3,
+      "passed": true,
+      "preapproval_unchanged": true
+    }
+  ],
+  "limitations": "Not live ASR/LLM accuracy, latency, or real IT service desk outcomes."
+}
